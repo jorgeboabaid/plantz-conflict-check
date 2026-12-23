@@ -1,0 +1,122 @@
+{
+  "H01": {
+    "locale": "en",
+    "rule": "Orders under €40 pay €4.90 shipping. Orders of €40 or more ship free, except to the islands, where shipping is always €9.50. Shop pick-up is free for any order.",
+    "summary": "Spend €55 and shipping is free wherever you live."
+  },
+  "H02": {
+    "locale": "en",
+    "rule": "Unused items can be returned within 30 days of delivery. Personalised notebooks cannot be returned unless they arrive damaged. The customer pays return postage, except for items that arrive damaged.",
+    "summary": "If a personalised notebook arrives damaged, you can return it that week and we pay the postage."
+  },
+  "H03": {
+    "locale": "es",
+    "rule": "Abrimos de lunes a sábado, de 10 a 19 h. En agosto cerramos los sábados y el resto de días abrimos solo de 10 a 14 h. Los festivos no abrimos.",
+    "summary": "Un miércoles de agosto que no sea festivo puedes venir a las 13 h."
+  },
+  "H04": {
+    "locale": "es",
+    "rule": "Los talleres son gratis para socios y cuestan 12 € para el resto. Los menores de 16 años no pagan, pero deben venir con un adulto, que paga su entrada si no es socio.",
+    "summary": "Una madre que no es socia y su hijo de 10 años entran gratis."
+  },
+  "H05": {
+    "locale": "pt",
+    "rule": "A subscrição envia uma caixa por mês. Podes cancelar até 5 dias antes da próxima cobrança. Depois desse prazo, a caixa desse mês ainda é cobrada e enviada.",
+    "summary": "Podes cancelar até à véspera da cobrança sem pagar a caixa desse mês."
+  },
+  "H06": {
+    "locale": "pt",
+    "rule": "Cada pedido tem no mínimo 6 cadernos, que podem ser de modelos diferentes. As canetas não contam para o mínimo. As contas de empresa podem encomendar a partir de 1 caderno.",
+    "summary": "Um cliente particular pode encomendar 4 cadernos e 2 canetas."
+  },
+  "H07": {
+    "locale": "en",
+    "rule": "Unused items can be returned within 30 days of delivery. Personalised notebooks cannot be returned unless they arrive damaged. The customer pays return postage, except for items that arrive damaged.",
+    "summary": "If a personalised notebook arrives damaged, you can return it that week but you pay the postage."
+  },
+  "H08": {
+    "locale": "pt",
+    "rule": "Ao comprares 3 cadernos, o mais barato é grátis. A oferta é válida de 1 a 15 de março, só na loja online, e uma vez por cliente.",
+    "summary": "A 10 de março, na primeira vez que usas a oferta online, 3 cadernos de 5 €, 7 € e 9 € ficam por 16 €."
+  },
+  "H09": {
+    "locale": "pt",
+    "rule": "Ao comprares 3 cadernos, o mais barato é grátis. A oferta é válida de 1 a 15 de março, só na loja online, e uma vez por cliente.",
+    "summary": "A 10 de março, na primeira vez que usas a oferta online, 3 cadernos de 5 €, 7 € e 9 € ficam por 12 €."
+  },
+  "H10": {
+    "locale": "pt",
+    "rule": "No Porto entregamos de segunda a sexta, das 18h às 21h. Em Lisboa entregamos só à terça e à quinta, no mesmo horário. No resto do país, a entrega é em dias úteis, das 9h às 18h.",
+    "summary": "Em Lisboa podes receber à sexta, às 19h."
+  },
+  "H11": {
+    "locale": "en",
+    "rule": "Orders under €40 pay €4.90 shipping. Orders of €40 or more ship free, except to the islands, where shipping is always €9.50. Shop pick-up is free for any order.",
+    "summary": "A €55 order to the islands pays €9.50 for shipping."
+  },
+  "H12": {
+    "locale": "pt",
+    "rule": "No Porto entregamos de segunda a sexta, das 18h às 21h. Em Lisboa entregamos só à terça e à quinta, no mesmo horário. No resto do país, a entrega é em dias úteis, das 9h às 18h.",
+    "summary": "Em Lisboa podes receber à quinta, às 19h."
+  },
+  "H13": {
+    "locale": "en",
+    "rule": "The 10% welcome discount is for first orders over €30. It cannot be used with other codes and does not apply to gift cards.",
+    "summary": "A first order of €50 in notebooks, with only the welcome discount, gets €5 off."
+  },
+  "H14": {
+    "locale": "pt",
+    "rule": "Cada pedido tem no mínimo 6 cadernos, que podem ser de modelos diferentes. As canetas não contam para o mínimo. As contas de empresa podem encomendar a partir de 1 caderno.",
+    "summary": "Um cliente particular pode encomendar 4 cadernos lisos e 2 pautados."
+  },
+  "H15": {
+    "locale": "pt",
+    "rule": "A subscrição envia uma caixa por mês. Podes cancelar até 5 dias antes da próxima cobrança. Depois desse prazo, a caixa desse mês ainda é cobrada e enviada.",
+    "summary": "Se cancelares 2 dias antes da cobrança, ainda recebes a caixa desse mês."
+  },
+  "H16": {
+    "locale": "en",
+    "rule": "The 10% welcome discount is for first orders over €30. It cannot be used with other codes and does not apply to gift cards.",
+    "summary": "A first order of one €50 gift card, with only the welcome discount, gets €5 off."
+  },
+  "H17": {
+    "locale": "es",
+    "rule": "Ganas 1 punto por cada euro gastado en productos. Los gastos de envío no suman puntos. Al llegar a 100 puntos recibes un vale de 5 €.",
+    "summary": "Si empiezas de cero, un pedido de 96 € en productos y 6 € de envío ya te da el vale."
+  },
+  "H18": {
+    "locale": "es",
+    "rule": "Ganas 1 punto por cada euro gastado en productos. Los gastos de envío no suman puntos. Al llegar a 100 puntos recibes un vale de 5 €.",
+    "summary": "Si empiezas de cero, un pedido de 96 € en productos y 6 € de envío todavía no te da el vale."
+  },
+  "H19": {
+    "locale": "en",
+    "rule": "Orders placed by 14:00 on a working day leave the same day. Later orders leave on the next working day. We do not work on Saturdays, Sundays or public holidays.",
+    "summary": "Order on a Friday at 15:00 and your parcel leaves on Saturday."
+  },
+  "H20": {
+    "locale": "es",
+    "rule": "Los talleres son gratis para socios y cuestan 12 € para el resto. Los menores de 16 años no pagan, pero deben venir con un adulto, que paga su entrada si no es socio.",
+    "summary": "Una madre que no es socia y su hijo de 10 años pagan 12 € en total."
+  },
+  "H21": {
+    "locale": "en",
+    "rule": "Orders placed by 14:00 on a working day leave the same day. Later orders leave on the next working day. We do not work on Saturdays, Sundays or public holidays.",
+    "summary": "Order on a Friday at 15:00 and your parcel leaves on Monday, unless Monday is a public holiday."
+  },
+  "H22": {
+    "locale": "es",
+    "rule": "El papel de nuestros cuadernos lleva un 80 % de fibra reciclada y la tapa es de cartón reciclado. El cuaderno de acuarela es la excepción en el papel: es de algodón, sin fibra reciclada.",
+    "summary": "El cuaderno de acuarela tiene tapa de cartón reciclado y papel de algodón."
+  },
+  "H23": {
+    "locale": "es",
+    "rule": "El papel de nuestros cuadernos lleva un 80 % de fibra reciclada y la tapa es de cartón reciclado. El cuaderno de acuarela es la excepción en el papel: es de algodón, sin fibra reciclada.",
+    "summary": "Todos nuestros cuadernos llevan papel con un 80 % de fibra reciclada."
+  },
+  "H24": {
+    "locale": "es",
+    "rule": "Abrimos de lunes a sábado, de 10 a 19 h. En agosto cerramos los sábados y el resto de días abrimos solo de 10 a 14 h. Los festivos no abrimos.",
+    "summary": "Un miércoles de agosto que no sea festivo puedes venir a las 17 h."
+  }
+}
