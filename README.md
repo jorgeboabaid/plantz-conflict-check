@@ -26,10 +26,13 @@ python3 conflict_check.py score answers.json
 | Method | Conflicts caught | Missed | False alarms |
 |---|---|---|---|
 | Compare the numbers in both texts | 6 of 18 | 12 | 0 |
+| Grok, free web app in Fast mode, 23 December 2026 | 18 of 18 | 0 | 0 |
 
 Comparing numbers finds a wrong quantity. It misses every wrong delivery day and every wrong shipping rule, because the numbers match or there are none.
 
-I have not run a language model on it yet. Grok is the first one I plan to test, and I will add the result here whether it is good or bad.
+Grok got all 36 right. I ran it in private chats and asked it not to search the web. The example in my first prompt gave away the answers to two cases, so I changed the example and ran it again. Both runs gave the same 36 answers. The second [prompt](results/prompt.txt) and its [full answer](results/grok-fast-2026-12-23.json) are in this repository. The app does not say which model version Fast uses.
+
+A full score also means these cases are too easy to show where Grok fails. There are only three patterns, repeated in each language with two sets of values. The next set needs longer texts with more than one rule in them.
 
 ## Limits
 
