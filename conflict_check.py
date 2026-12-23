@@ -8,6 +8,8 @@ import re
 import sys
 from pathlib import Path
 
+from hard_cases import HARD
+
 HERE = Path(__file__).parent
 KINDS = ["quantity", "day", "threshold"]
 
@@ -58,6 +60,19 @@ def build_cases():
     return dict(zip(ids, (c for c, _ in rows))), dict(zip(ids, (a for _, a in rows)))
 
 
+def build_hard_cases():
+    """Return (cases, answers) for the harder set. The kind is the language."""
+    rows = []
+    for locale, examples in HARD.items():
+        for page, agrees, conflicts in examples:
+            for summary, conflict in ((agrees, False), (conflicts, True)):
+                rows.append(({"locale": locale, "rule": page, "summary": summary},
+                             {"kind": locale, "conflict": conflict}))
+    random.Random(20261223).shuffle(rows)
+    ids = [f"H{n:02}" for n in range(1, len(rows) + 1)]
+    return dict(zip(ids, (c for c, _ in rows))), dict(zip(ids, (a for _, a in rows)))
+
+
 def number_baseline(cases):
     """Flag a case when the numbers in the two texts differ."""
     def numbers(text):
@@ -80,7 +95,7 @@ def score(expected, given):
             or any(type(v) is not bool for v in given.values())):
         raise ValueError("Give exactly one true or false per case id")
     result = {}
-    for kind in KINDS + ["all"]:
+    for kind in [*dict.fromkeys(a["kind"] for a in expected.values()), "all"]:
         pairs = [(a["conflict"], given[i]) for i, a in expected.items() if kind in ("all", a["kind"])]
         result[kind] = {"cases": len(pairs), "caught": pairs.count((True, True)),
                         "missed": pairs.count((True, False)), "false_alarms": pairs.count((False, True))}
@@ -88,16 +103,20 @@ def score(expected, given):
 
 
 def main(args):
-    cases, answers = build_cases()
+    hard = args[-1:] == ["hard"]
+    if hard:
+        args = args[:-1]
+    cases, answers = build_hard_cases() if hard else build_cases()
     if args == ["build"]:
-        (HERE / "cases.json").write_text(json.dumps(cases, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        print(f"Wrote {len(cases)} cases to cases.json")
+        name = "cases_hard.json" if hard else "cases.json"
+        (HERE / name).write_text(json.dumps(cases, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"Wrote {len(cases)} cases to {name}")
     elif args == ["baseline"]:
         print(json.dumps(score(answers, number_baseline(cases)), indent=2))
     elif len(args) == 2 and args[0] == "score":
         print(json.dumps(score(answers, load_answers(Path(args[1]).read_text(encoding="utf-8"))), indent=2))
     else:
-        sys.exit("Usage: conflict_check.py build | baseline | score ANSWERS.json")
+        sys.exit("Usage: conflict_check.py build | baseline | score ANSWERS.json, then hard for the harder set")
 
 
 if __name__ == "__main__":
