@@ -1,5 +1,7 @@
 # Store text conflict check
 
+[![Tests](https://github.com/jorgeboabaid/plantz-conflict-check/actions/workflows/test.yml/badge.svg)](https://github.com/jorgeboabaid/plantz-conflict-check/actions/workflows/test.yml)
+
 A small test set for one problem: two texts in an online store that contradict each other. A page says the minimum order is 8, its search description says 7.
 
 I run [Plantz](https://plantz.pt), a frozen plant-based food company in Portugal, and our store is in Portuguese, English and Spanish. I want to know how well a language model spots these conflicts before I let one near our store checks.
